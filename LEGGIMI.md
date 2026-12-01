@@ -31,9 +31,9 @@ La registrazione va in tempo reale: una clip da 30 secondi richiede 30 secondi.
 4. Con i tasti 1–9, 0 e - cambi visual mentre suoni. Puoi anche registrare il live.
 
 ## Novità
-- **Esporta MP4**: non registra lo schermo, disegna ogni fotogramma a piena qualità dalla traccia caricata (30 o 60 fps) e scrive il file. Serve Chrome o Edge e la cartella `vendor` accanto al file. Per il live resta "Registra clip".
-- **Nuovi visual**: Radici, Cristalli, Fioritura, Turing (crescono e si ritirano). Tasti 1–9, 0 e -.
-- **Morphing**: tre stili (rumore, dal centro, a strisce, a caso) e "Parti sul kick".
+- **Esporta MP4**: non registra lo schermo, disegna ogni fotogramma a piena qualità dalla traccia caricata (30 o 60 fps) e scrive il file. Serve Chrome o Edge e la cartella `vendor` accanto al file. Con Chrome o Edge ti chiede dove salvare e scrive direttamente su disco, quindi va bene anche per un set intero ("Tutta la traccia"); senza questa funzione sopra i 5 minuti usa la qualità Leggera. Durante l'export formato, qualità e fps sono bloccati. Per il live resta "Registra clip", che registra il canale scelto nel menu dei canali.
+- **18 visual** (tasti 1–0, -, =, Q, W, E, R, T, Y, scritti sul pulsante): Fluido, Tunnel, Mandala, Stelle, Onde, Aurora, Foto/Video, Radici, Cristalli, Fioritura, Turing, Filamenti, Sfocato, Vortice, Iridescente, Portale, Cristallo, Galassia.
+- **Morphing vero** tra Fluido, Tunnel, Mandala, Stelle, Onde, Aurora, Foto/Video, Portale, Cristallo e Galassia: le forme si trasformano (lo spazio si piega), insieme a palette, simmetria, velocità, reazione, variazione e grana. Da o verso gli altri visual (Radici, Cristalli, Fioritura, Turing, Filamenti, Sfocato, Vortice, Iridescente) c'è la dissolvenza, con tre stili (rumore, dal centro, a strisce, a caso) e "Parti sul kick".
 - **Preset**: 6 slot salvabili, "Sorprendimi", esporta e importa in un file.
 - **Live**: tasto P nasconde i controlli, tasto B schermo nero, indicatori di basso/medi/alti/kick, BPM stimato, sensibilità audio, risoluzione adattiva, ricorda l'ingresso audio.
 - **Tracklist**: scrivi `@Mandala` a fine riga e a quel brano l'effetto cambia da solo.
